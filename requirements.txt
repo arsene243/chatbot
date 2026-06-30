@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-google-genai
+pydantic
+faiss-cpu
+google-genai
+langchain_classic
+python-dotenv
+pypdf
+truststore
